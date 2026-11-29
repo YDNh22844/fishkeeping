@@ -10,7 +10,7 @@
 | 项目 | 用途 | 许可/状态 |
 |---|---|---|
 | Coopanion | 桌宠/QQ 平台 | 按上游 LICENSE |
-| SnowLuma | QQ → OneBot 桥 | source-available + EULA；不随包分发 |
+| SnowLuma | QQ → OneBot 桥 | 不随包分发；由使用者自行获取 |
 | NapCat | QQ → OneBot 备选 | 按上游 LICENSE |
 | 灵枢 / dsh-memory / lingshu | 记忆/身体路线 | 按各自仓库 LICENSE（MIT/CC0 以仓库为准） |
 | 图书馆计划 | 记忆结构 | 本手册同一许可 |

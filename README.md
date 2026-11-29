@@ -155,15 +155,24 @@ Model:    deepseek-chat / 你的模型名
 
 推荐：**SnowLuma**。备选：**NapCat**。
 
-SnowLuma 官方 Release 当前不可用（404），不要把死链给小白。  
-用你本地的：
+SnowLuma 现在没有稳定的公开下载入口，本文**不托管、不给镜像、不放二进制**。
+
+获取方式：
 
 ```text
-SnowLuma 2.2.0 完整包（本地 zip，维护者私下提供）
-安装后 runtime 可能显示 2.2.1
+1. 朋友私下传你一份 SnowLuma win-x64 完整包
+2. 或者让你的 DSH 自己搜索/下载 SnowLuma
 ```
 
-本仓库**不分发** SnowLuma 二进制：它的 EULA 5.4 禁止单独再分发/并入第三方安装包。  
+装完只认：
+
+```text
+launcher.bat
+http://127.0.0.1:5099
+OneBot HTTP 127.0.0.1:3000
+OneBot WS   127.0.0.1:3001
+```
+
 备选 NapCat：生态大，但要自己配 OneBot。
 
 先确认：有没有单独的小号 QQ？没有就先注册小号，不要拿主号试。

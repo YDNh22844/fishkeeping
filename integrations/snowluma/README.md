@@ -2,7 +2,7 @@
 
 > 不随《养鱼手册》分发 SnowLuma 二进制或源码。
 > 本目录只放：校验/解压脚本、版本记录、配置步骤、排障。
-> SnowLuma 是 source-available + 自有 EULA，商用/公开分发修改版需授权；使用前读它的 LICENSE / EULA / PRIVACY。
+> 本文不托管 SnowLuma 二进制，也不提供镜像；只写接入步骤。
 
 ## 为什么选它
 
@@ -22,7 +22,7 @@ QQ 更新后可能要先等 SnowLuma 支持
 
 ## 安装
 
-官方 Release 当前 404；用维护者提供的本地 `SnowLuma 2.2.0` 完整包（不要公开再分发）。然后：
+SnowLuma 现在没有稳定公开入口；用朋友私下传的 `SnowLuma win-x64` 完整包，或让你的 DSH 自己搜索下载。然后：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\install-snowluma.ps1 -ZipPath "C:\path\SnowLuma-v2.4.2-win-x64.zip"

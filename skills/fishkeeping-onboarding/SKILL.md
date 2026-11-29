@@ -155,16 +155,15 @@ Coopanion 当身体和 QQ
 QQ 接入细节：
 
 ```text
-SnowLuma 官方 Release 当前 404，不要给死链
-用维护者提供的本地 2.2.0 完整包
+SnowLuma 现在没有稳定公开入口，本文不给死链/镜像
+让朋友的 DSH 自己搜索/下载 SnowLuma win-x64
+或由朋友私下传一份
 运行 launcher.bat
 打开 http://127.0.0.1:5099
 OneBot HTTP 127.0.0.1:3000
 OneBot WS   127.0.0.1:3001
 token 只进私有配置
 ```
-
-本仓库不分发 SnowLuma 二进制：EULA 5.4 禁止单独再分发/并入第三方安装包。
 
 ### B. 灵枢
 
