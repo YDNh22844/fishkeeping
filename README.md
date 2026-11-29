@@ -20,6 +20,7 @@ docs/07-DSH鱼并入Coo.md  已有 DSH 鱼怎么并成一条
 docs/08-人设定制与冻结.md 性别/称呼/性格/口吻/边界/冻结
 docs/09-DSH操控Coo.md    让 DSH 直接改 Coo，不点菜单
 docs/10-DSH更新与插件防爆.md 更新影响/备份/逐个放行/回滚
+docs/11-版本管理.md      人设/记忆/配置/插件怎么版本化
 templates/               图书馆/世界树/群规/人册模板
 CHECKLIST.md             验收清单
 TROUBLESHOOTING.md       排障
