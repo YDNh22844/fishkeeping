@@ -153,3 +153,42 @@ API/协议术语
 只保存没应用 → 当前对话没变
 全局替换 → 把群名/工具名也改了
 ```
+
+## 人设到底放哪 / 会不会同步
+
+```text
+CONSTITUTION.md  → 人设与行为原则
+PARTNER.md       → 伙伴/关系补充
+ORIENTATION      → 基础运行约定（平台）
+```
+
+实际文件：
+
+```text
+<Coopanion数据目录>/home/companion/workspace/CONSTITUTION.md
+<Coopanion数据目录>/home/companion/workspace/PARTNER.md
+```
+
+同步规则：
+
+```text
+UI 里编辑 → 写的就是这两个文件
+保存后点「立即应用」/清空重开 → 当前对话才用新内容
+只保存不应用 → 当前对话还是旧的
+```
+
+注意：
+
+```text
+Coo 包里的 CONSTITUTION.seed.md 只是“工作区没有文件时”的种子
+工作区已有 CONSTITUTION.md 时，以工作区那份为准，不会和 seed 自动合并
+DSH 直接改文件 → Coo 下次重建前缀才读到；UI 需要刷新/重开
+不要 UI 和 DSH 同时改同一份
+```
+
+冻结/备份：
+
+```text
+冻结前把 CONSTITUTION.md、PARTNER.md、library/ 一起备份
+没有“自动同步到另一份人设”这回事，只有这两个文件 + 记忆
+```
