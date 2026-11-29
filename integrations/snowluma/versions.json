@@ -1,0 +1,7 @@
+{
+  "local_zip_version": "2.2.0",
+  "installed_runtime_version": "2.2.1",
+  "local_zip_sha256": "4E293F1E4452C9AE0D8A8D4F065DEA8A170CA64502F2D6D4BFF8F92A826B5F75",
+  "official_page": "https://github.com/SnowLuma/SnowLuma/releases",
+  "note": "截图里的 2.2.4 与本机 zip 不一致；以 zip 内 package.json 和安装目录为准。官方 2.4.2 资产当前不可用，不写其哈希。"
+}

@@ -1,0 +1,37 @@
+# 文档索引
+
+## 先读
+
+```text
+00-术语.md        身体/脑子/记忆/桥，先分清
+03-防八股.md      20 组 AI vs 鱼的对照
+```
+
+## 模板
+
+```text
+templates/index-row.md       索引行
+templates/library-card.md    图书馆卡片
+templates/world-tree.md      世界树最小字段
+templates/group-policy.md    群规
+templates/people.example.md  人册
+```
+
+## 操作
+
+```text
+CHECKLIST.md          验收清单
+TROUBLESHOOTING.md    排障
+VERSIONS.md           本机实测版本/SHA256
+TEST-PLAN.md          干净机器实测计划（未执行）
+CREDITS.md            致谢/第三方/授权状态
+```
+
+## 代码/接入
+
+```text
+integrations/api/
+integrations/snowluma/
+integrations/coopanion/plugins.md
+skills/fishkeeping-onboarding/SKILL.md
+```
