@@ -35,3 +35,13 @@ SHA256：4E293F1E4452C9AE0D8A8D4F065DEA8A170CA64502F2D6D4BFF8F92A826B5F75
 Get-FileHash .\Coopanion-Setup-0.2.25.exe -Algorithm SHA256
 Get-FileHash .\SnowLuma.zip -Algorithm SHA256
 ```
+
+## 外部测试环境
+
+```text
+SnowLuma 2.4.2 注入 QQNT 9.9.30-48762
+Windows 11 Pro
+DSH Desktop
+```
+
+这是另一位测试者的环境，没有本机 zip 哈希；不要和本机 2.2.0/2.2.1 混用。

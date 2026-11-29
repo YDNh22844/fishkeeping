@@ -44,3 +44,29 @@ Fish key 失效
 按 QQ 提示验证
 不要连续换桥/换 IP
 ```
+
+## 新设备安全验证
+
+```text
+扫码/短信只能在手机做
+自动化绕不过
+操作者必须在机器旁
+```
+
+## QQ 重启后私聊不回、群正常
+
+```text
+SnowLuma 走了 reconnect，只恢复群/戳一戳
+杀 QQ 主进程重开，让它重新 loadModuleManual
+热重载通常无效：命名管道仍在
+```
+
+## private-message reporting unavailable
+
+```text
+这是假警报
+私聊可能仍正常
+读 SnowLuma messages.db 看 post_type：
+  message = 入站
+  message_sent = 机器人自己发的
+```
