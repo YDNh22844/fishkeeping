@@ -22,7 +22,7 @@ QQ 更新后可能要先等 SnowLuma 支持
 
 ## 安装
 
-先自己从官方 Release 下载 `SnowLuma-v*-win-x64.zip`，然后：
+官方 Release 当前 404；用维护者提供的本地 `SnowLuma 2.2.0` 完整包（不要公开再分发）。然后：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\install-snowluma.ps1 -ZipPath "C:\path\SnowLuma-v2.4.2-win-x64.zip"
