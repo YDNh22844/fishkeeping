@@ -192,3 +192,40 @@ DSH 直接改文件 → Coo 下次重建前缀才读到；UI 需要刷新/重开
 冻结前把 CONSTITUTION.md、PARTNER.md、library/ 一起备份
 没有“自动同步到另一份人设”这回事，只有这两个文件 + 记忆
 ```
+
+## 两份人设会不会冲突
+
+不会，前提是分工清楚。
+
+```text
+CONSTITUTION = 我是谁 / 怎么做事
+PARTNER      = 我在跟谁相处
+```
+
+三种“不会冲突”：
+
+```text
+seed vs workspace：
+  工作区有 CONSTITUTION.md，seed 就不参与
+
+CONSTITUTION vs PARTNER：
+  一个写身份，一个写关系；不重复就不冲突
+
+UI vs DSH：
+  只要不同时改同一份，就不会互相覆盖
+```
+
+真正会冲突的只有两种：
+
+```text
+1. 两边都写名字/性格/规矩 → 模型看到两套“我是谁”
+2. UI 和 DSH 同时改同一份 → 后保存的覆盖先保存的
+```
+
+现在这两份都加载，机制上 seed 不参与；  
+**内容上有没有重复，要看文件本身**。建议换完后扫一遍：
+
+```text
+CONSTITUTION.md 和 PARTNER.md
+只查重复/矛盾，不改
+```
