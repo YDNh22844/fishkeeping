@@ -647,10 +647,6 @@ SnowLuma：source-available + EULA，不随本手册分发
 
 ---
 
-## 宣传视频
-
-- [marketing/VIDEO-PROMO.md](marketing/VIDEO-PROMO.md)
-
 ## 给 DSH 的入口
 
 把这份手册交给 DSH 时，不要让它一次读完所有步骤；先加载：
