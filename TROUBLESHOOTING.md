@@ -70,3 +70,39 @@ SnowLuma 走了 reconnect，只恢复群/戳一戳
   message = 入站
   message_sent = 机器人自己发的
 ```
+
+## 关掉 DSH 后，Coo 一直“等不到连接”
+
+不是人格问题，是 Coo 的模型/桥还挂在 DSH 上。
+
+判断：
+
+```text
+DSH 开着 → Coo 能回
+DSH 关掉 → Coo 等连接
+```
+
+说明 Coo 用的不是自己的模型 provider，而是：
+
+```text
+DSH 的本地 agent / bridge
+某个本地端口
+DSH 代管的 API 连接
+```
+
+修法：
+
+```text
+1. Coo 设置 → 模型提供商
+   填自己的 Base URL + API Key + Model
+2. 关掉 DSH 相关的 bridge/relay
+3. 重启 Coo
+4. 关 DSH，再测
+```
+
+如果 Coo 里没有独立 Key：
+
+```text
+要么 DSH 一直开着
+要么给 Coo 单独配一个模型 API
+```
