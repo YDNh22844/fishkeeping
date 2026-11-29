@@ -676,3 +676,15 @@ skills/fishkeeping-onboarding/SKILL.md
 先跑 3 天，再扩
 下载/覆盖/删除前先确认
 ```
+
+---
+
+## 版权与署名
+
+```text
+《养鱼手册》 © 2026 缘定奈何（Y.D.Nh）
+License: 大肥鱼开源许可 1.0（见 LICENSE）
+```
+
+转载、修改、再分发请保留署名与 LICENSE。  
+这不是平台“官方认证”，是作者版权声明与署名。

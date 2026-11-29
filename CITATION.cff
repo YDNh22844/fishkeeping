@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this handbook, please cite it as below."
+title: "养鱼手册 / Fishkeeping Handbook"
+abstract: "给第一次养 AI 鱼的人：一条可照着走、可修改、可回滚的引导手册。"
+authors:
+  - name: "缘定奈何 (Y.D.Nh)"
+version: "0.1.0"
+date-released: "2026-11-29"
+url: "https://github.com/YDNh22844/fishkeeping"
+license-url: "https://github.com/YDNh22844/fishkeeping/blob/main/LICENSE"
