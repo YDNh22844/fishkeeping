@@ -7,6 +7,7 @@
 03-防八股.md      20 组 AI vs 鱼的对照
 04-DSH直连.md     已有 DSH 直连的测试路线
 06-Coopanion替换人设.md  Coo 换人设/替换大肥鱼
+07-DSH鱼并入Coo.md      已有 DSH 鱼怎么并成一条
 ```
 
 ## 模板
