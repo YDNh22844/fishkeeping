@@ -148,9 +148,9 @@ https://github.com/YDNh22844/nanai-persona-template
 然后：
 
 ```text
-快速 → Coopanion + 图书馆
-搭久 → 灵枢 + 图书馆
-犹豫 → 默认 Coopanion
+快速（今天先聊） → Coopanion + 图书馆
+搭久（愿意花几天） → **灵枢 + 图书馆，不要再劝回 Coo**
+犹豫/说不清 → 默认 Coopanion
 ```
 
 ## 第一步：只问 5 个问题
@@ -183,6 +183,38 @@ https://github.com/YDNh22844/nanai-persona-template
 先走 Coopanion。它能把身体、QQ、语音和长期记忆一起跑起来。
 记忆用图书馆计划，不追求灵枢三仓。
 ```
+
+
+## 用户选“搭久”时：直接给灵枢三仓
+
+不要再说“灵枢先不装”。用户已经选了，就按灵枢走。
+
+```text
+灵/理论：https://github.com/FuRongJun-1999/CommonTrustProtocol
+脑/记忆：https://github.com/FuRongJun-1999/dsh-memory
+身/世界：https://github.com/FuRongJun-1999/lingshu
+```
+
+顺序：
+
+```text
+1. 先装脑 dsh-memory
+2. 接 DSH（MCP 或插件）
+3. 再装身体 lingshu
+4. CommonTrustProtocol 只读，不装
+```
+
+前置：
+
+```text
+Python 3.12
+Node.js 22+
+能接受 MCP/命令行
+```
+
+如果用户说“我要上灵枢”，不要用“完整记忆 ≠ 灵枢”劝回 Coo。  
+那句话只用于“用户只是想要长期记忆、并不想搭三仓”的情况。
+
 
 ### 选灵枢
 
