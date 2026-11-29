@@ -14,6 +14,7 @@
 docs/00-术语.md          先分清身体/脑子/记忆/桥
 docs/03-防八股.md        20 组对照
 docs/04-DSH直连.md       已有 DSH 直连的测试路线
+docs/06-Coopanion替换人设.md  Coo 里怎么换掉大肥鱼
 templates/               图书馆/世界树/群规/人册模板
 CHECKLIST.md             验收清单
 TROUBLESHOOTING.md       排障
