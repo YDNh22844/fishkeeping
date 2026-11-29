@@ -22,6 +22,7 @@ docs/09-DSH操控Coo.md    让 DSH 直接改 Coo，不点菜单
 docs/10-DSH更新与插件防爆.md 更新影响/备份/逐个放行/回滚
 docs/11-版本管理.md      人设/记忆/配置/插件怎么版本化
 docs/12-按需加装.md      已有鱼只补缺的那块
+docs/13-DSH执行工具.md   DSH 有权限但不能装时先查什么
 templates/               图书馆/世界树/群规/人册模板
 CHECKLIST.md             验收清单
 TROUBLESHOOTING.md       排障

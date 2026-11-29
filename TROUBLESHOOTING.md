@@ -106,3 +106,22 @@ DSH 代管的 API 连接
 要么 DSH 一直开着
 要么给 Coo 单独配一个模型 API
 ```
+
+## DSH 有完全权限，但不能下载/解压/启动
+
+不是权限，是工具。
+
+```text
+只有 read/read_image/cg/working_directory
+没有 ops_bash/shell/exec
+```
+
+修：
+
+```text
+设置 → 工具/插件 → 开 ops_bash/Bash/命令执行
+或换“干活档”/新建允许执行的会话
+验证：echo ok
+```
+
+不要用完全权限代替执行工具。
