@@ -17,6 +17,7 @@ docs/03-防八股.md        20 组对照
 docs/04-DSH直连.md       已有 DSH 直连的测试路线
 docs/06-Coopanion替换人设.md  Coo 里怎么换掉大肥鱼
 docs/07-DSH鱼并入Coo.md  已有 DSH 鱼怎么并成一条
+docs/08-人设定制与冻结.md 性别/称呼/性格/口吻/边界/冻结
 templates/               图书馆/世界树/群规/人册模板
 CHECKLIST.md             验收清单
 TROUBLESHOOTING.md       排障
